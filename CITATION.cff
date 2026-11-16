@@ -30,24 +30,23 @@ keywords:
   - survival analysis
 # The manuscript is a bioRxiv preprint. On acceptance, replace status, journal,
 # DOI and dates with those of the published article.
-# The title below is that of preprint version 1, the only version posted so far.
-# When version 2 is posted, replace it with the version 2 title, "Transcription
-# factor activities as a shared representation for drug repurposing hypotheses
-# in breast cancer". The DOI stays the same across bioRxiv versions.
+# The title and date below are those of preprint version 2, posted on
+# 15 November 2026. Version 1 was posted on 14 September 2026 under another
+# title. The DOI stays the same across bioRxiv versions.
 preferred-citation:
   type: article
   status: preprint
   journal: bioRxiv
   doi: "10.64898/2026.09.08.750045"
   year: 2026
-  date-published: "2026-09-14"
+  date-published: "2026-11-15"
   url: "https://doi.org/10.64898/2026.09.08.750045"
-  title: "Heterogeneous graph neural networks with biological prior knowledge for interpretable drug repurposing in triple-negative breast cancer"
+  title: "Transcription factor activities as a shared representation for drug repurposing hypotheses in breast cancer"
   authors:
     - family-names: Fernandez-Lozano
       given-names: Carlos
       orcid: "https://orcid.org/0000-0003-0413-5677"
-      affiliation: "Department of Computer Science and Information Technologies, Faculty of Computer Science, Universidade da Coruna"
+      affiliation: "Department of Computer Science and Information Technologies, Faculty of Computer Science, Universidade da Coruna. Institute of Biomedical Research of A Coruna (INIBIC), A Coruna University Hospital (CHUAC)"
     - family-names: Ferreiro
       given-names: David
       orcid: "https://orcid.org/0000-0003-0757-7702"
